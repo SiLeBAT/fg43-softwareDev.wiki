@@ -3,7 +3,7 @@
 * 'Git History', 'GitLens'
 * 'Version Lens'
 * 'HTML Preview', 'Markdown Preview Enhanced'
-* 'ESLint', 'TSLint', 'stylelint', 'markdownlint', 'Beautify css/sass/cscc/less'
+* 'ESLint', 'stylelint', 'markdownlint', 'Beautify css/sass/cscc/less'
 * 'Debugger for Chrome'
 
 # Initial setup:
