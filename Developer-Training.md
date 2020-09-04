@@ -16,5 +16,7 @@
 ### Schedule
 |Date|Topic|Speaker|
 |----|-----|-------|
-|15.11|Git|MR|
-|22.10|Security Knowledge Framework|BL|
+|21.08.2020|Cube CSS|MK|
+|17.07.2020|Firebase|JF|
+|15.11.2019|Git|MR|
+|22.10.2019|Security Knowledge Framework|BL|
