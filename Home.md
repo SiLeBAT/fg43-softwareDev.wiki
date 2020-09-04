@@ -1,1 +1,4 @@
-Welcome to the fg43-softwareDev wiki!
+Welcome to the mibi-portal-resources wiki!
+
+
+Please navigate to one of the pages of interest =>
