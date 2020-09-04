@@ -5,6 +5,9 @@ https://git-scm.com/download
 
 And please follow the first time set-up: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
+# Node version Manager
+nvm
+
 # node (8.11.3)
 
 https://nodejs.org/download/release/v8.11.3/
