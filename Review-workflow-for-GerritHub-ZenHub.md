@@ -5,7 +5,7 @@ For more extensive tickets it is recommended to use the following commit-review 
 Braches erstellen
 
 * Ticket branch von _develop_ erstellen: _story/123_
-* Branch auf GerritHub pushen: `git push --set-upstream HEAD:story/123`
+* Branch auf GerritHub pushen: `git push origin --set-upstream HEAD:story/123`
 
 # 2 Entwicklungsphase
 
