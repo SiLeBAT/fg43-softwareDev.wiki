@@ -14,7 +14,7 @@ Entwickeln -> Committen -> Reviewen
 * Loop
     * Nach jeder zusammenhängende Änderung während des Entwicklungsprozesses einen commit auf _story/123_ machen. Die einzelnen Commits müssen keinen funktionierenden Code enthalten sondern stellen den Work in Progress dar.
     * In der commit message kurz für den Reviewer beschreiben was sich geändert hat.
-    * Commit pushen: `push origin HEAD:refs/for/story/123`
+    * Commit pushen: `git push origin HEAD:refs/for/story/123`
     * Reviewer auf GerritHub festlegen (Der Reviewer kann jetzt, muss aber nicht mit dem Review anfangen)
 * End Loop (Reviews und pushes können parallel erfolgen => Coder muss nicht auf den Reviewer warten um weiterzuentwickeln)
 * Nach dem letzten Commit das Ticket auf ZenHub nach Review schieben und den Reviewer assignen. Spätestens jetzt muss der Reviewer mit den Reviews anfangen.
