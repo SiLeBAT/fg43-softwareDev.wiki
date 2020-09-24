@@ -12,7 +12,7 @@ Braches erstellen
 Entwickeln -> Committen -> Reviewen
 
 * Loop
-    * Nach jeder zusammenhängende Änderung während des Entwicklungsprozesses einen commit auf _story/123_ machen. Die einzelnen Commits müssen keinen funktionierenden Code enthalten sondern stellen den Work in Progress dar.
+    * Nach jeder zusammenhängende Änderung während des Entwicklungsprozesses einen commit auf _story/123_ machen. Die einzelnen Commits müssen keinen funktionierenden Code enthalten sondern stellen den Work in Progress dar. Der Code sollte aber kompilierbar sein.
     * In der commit message kurz für den Reviewer beschreiben was sich geändert hat.
     * Commit pushen: `git push origin HEAD:refs/for/story/123`
     * Reviewer auf GerritHub festlegen (Der Reviewer kann jetzt, muss aber nicht mit dem Review anfangen)
