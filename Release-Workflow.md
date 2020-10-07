@@ -63,4 +63,4 @@
 ````
 3. In ZenHub -> Reports -> Release Reports: rename the client-/server-/data-/config-rc-${version-number} releases to client-/server-/data-/config-${version-number}. 
 
-4. Update the Release configuration table below.
+4. Update the Release configuration in the project specific 'Release configuration' wiki.
