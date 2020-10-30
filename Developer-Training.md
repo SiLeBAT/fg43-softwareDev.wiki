@@ -16,6 +16,7 @@
 ### Schedule
 |Date|Topic|Speaker|
 |----|-----|-------|
+|30.10.2020|Introduction to Design Thinking|SP|
 |21.08.2020|Cube CSS|MK|
 |17.07.2020|Firebase|JF|
 |15.11.2019|Git|MR|
