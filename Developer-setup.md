@@ -12,7 +12,7 @@ nvm
 
 https://nodejs.org/download/release/v12.15.0/
 
-# npm (tested with 6.1.0)
+# npm (tested with 6.13.4)
 
 ## configuration for Linux/Mac (for using npm without sudo)
 
