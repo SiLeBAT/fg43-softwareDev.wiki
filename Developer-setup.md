@@ -40,7 +40,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 
 ## update npm
 
-* `npm install npm@6.1.0 -g`
+* `npm install npm@6.13.4 -g`
 
 # Recommended developer Visual Studio Code Plugins
 * 'Open In Default Browser'
