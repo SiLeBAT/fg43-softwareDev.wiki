@@ -8,7 +8,7 @@ And please follow the first time set-up: https://git-scm.com/book/en/v2/Getting-
 # Node version Manager
 nvm
 
-# node (8.11.3)
+# node (12.15.0)
 
 https://nodejs.org/download/release/v8.11.3/
 
