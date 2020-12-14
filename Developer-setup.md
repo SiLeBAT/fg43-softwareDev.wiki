@@ -10,7 +10,7 @@ nvm
 
 # node (12.15.0)
 
-https://nodejs.org/download/release/v8.11.3/
+https://nodejs.org/download/release/v12.15.0/
 
 # npm (tested with 6.1.0)
 
