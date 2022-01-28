@@ -2,4 +2,15 @@ Welcome to the FG43 Software development wiki!
 
 Please navigate to one of the pages of interest:
 
-[Test](Current-Products)
+* [Current Products](Current-Products)
+* Developer Guidelines
+  * [Developer Setup](Developer-setup)
+  * [Git Workflow](Git-Workflow)
+  * [Review workflow](Review-workflow-for-GerritHub-ZenHub)
+  * [Release Workflow](Release-Workflow)
+  * [Test Portfolio](Test-Portfolio)
+  * [Server side Logging](Server-side-Logging)
+* Project Workflows
+  * [Scrum](Scrum)
+  * [Ticket Workflow](Ticket-Workflow)
+* [Developer Training](Developer-Training)
