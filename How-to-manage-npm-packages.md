@@ -1,8 +1,8 @@
-# How to manage npm packages (npm v8)
-
 This document lists some best practices for maintaining npm-packages.
 
-## Contents
+Tested with npm v8
+
+# Contents
 
 * [DO NOT](#do-not)
 * [Manage packages](#manage-packages)
@@ -24,7 +24,7 @@ This document lists some best practices for maintaining npm-packages.
 * [Semantic version hints](#semantic-version-hints)
 
 
-## **DO NOT**
+# **DO NOT**
 
 * **Use `npm update`.** This will update _package-lock.json_ but not _package.json_.
 * **Delete _package-lock.json_ and _node\_modules_ and run `npm install`.** This will update _package-lock.json_ but not _package.json_. See also [Recreate _package-lock.json_](#recreate-package-lock).
@@ -32,7 +32,7 @@ This document lists some best practices for maintaining npm-packages.
 * **Update libraries without checking their changelogs.**
 * **Rely on a vendor's commitment to not introduce breaking changes.** So always test after an update.
 
-## Manage packages
+# Manage packages
 
 It is recommend to use the _Visual Studio Code_ plugin **_Version Lens_** to help with keeping track of package versions.
 
@@ -49,7 +49,7 @@ Steps you should follow every time you **change any packages**:
   * **Consider using `npm list <package>`** to check if the right versions are installed.
   * **Commit _package.json_ AND _package-lock.json_**
 
-### Install packages from current branch
+## Install packages from current branch
 
 _package-lock.json_ => *_node\_modules_
 
@@ -59,7 +59,7 @@ Reset your local _node\_modules_ to exactly the versions as defined in _package-
 * **... and before changing any packages:**
 * **Run `npm ci`.** This will not change _package-lock.json_ nor _package.json_.
 
-### Update a package
+## Update a package
 
 _package.json_ => _node\_modules_ => _package-lock.json_
 
@@ -67,7 +67,7 @@ Update _package-lock.json_ and _node\_modules_ to exactly the versions as define
 
 * **READ THE CHANGELOG.** The update might introduce breaking changes.
 
-#### Update to a latest satisfied version by semantic versioning
+### Update to a latest satisfied version by semantic versioning
 
 * **Run `npm ci`**
 * **Set version in _package.json_**
@@ -78,20 +78,20 @@ Update _package-lock.json_ and _node\_modules_ to exactly the versions as define
 * **Run `npm install`.** This also updates the dependency tree in _package-lock.json_.
 * **Run `npm list <package>`** to check if the right version was installed.
 
-#### Update package to a specific version
+### Update package to a specific version
 
 * **Run `npm ci`**
 * **Run `npm install <package>@<version>`.**
 * **Restore semantic version hint in _package.json_**
 
-### Remove a package
+## Remove a package
 
 * **Run `npm ci`**
 * **Remove package from _package.json_**
 * **Save _package.json_**
 * **Run `npm install`.** This also updates the dependency tree in _package-lock.json_.
 
-### Downgrade a package
+## Downgrade a package
 
 * **Run `npm ci`**
 * **Run `npm install <package>@<version>`.** This will also reset the semantic version hint for the package.
@@ -100,16 +100,16 @@ Update _package-lock.json_ and _node\_modules_ to exactly the versions as define
   * Change version manually in _package.json_.
   * Run `npm install`. This will install the max version allowed by semantic versioning and make _package.json_ out of sync to _package-lock.json_.
 
-### Install a new package
+## Install a new package
 
 * **Do you really need an additional library?** See: [How to decide to add a new library](#how-to-decide-to-add-a-new-library)
 * **Run `npm ci`**
 * **Run `npm install <package>@<version> --save-prod|save-dev`**
 * **Set semantic version hint in _package.json_.** See: [Semantic version hints](#semantic-version-hints)
 
-## Solve problems
+# Solve problems
 
-### Fix package-lock
+## Fix package-lock
 
 _package.json_ => _node\_modules_ => *_package-lock.json_
 
@@ -121,7 +121,7 @@ Rewrite _package-lock.json_ to the versions installed in your _node\_modules_.
 * **Delete _package-lock.json_**
 * **Run `npm install`**
 
-### Recreate package-lock
+## Recreate package-lock
 
 _package.json_ => *_node\_modules_ => *_package-lock.json_
 
@@ -133,7 +133,7 @@ Recreate your dependency tree. This might be useful after a major update to opti
 * **Delete _node\_modules_**
 * **Run `npm install`**
 
-### List installed packages and show problems
+## List installed packages and show problems
 
 This will list the dependencies as installed in your **_node\_modules_** folder. This will also scan for any problems in the dependency tree.
 
@@ -150,7 +150,7 @@ Also useful:
 * `npm list --prod`
 * `npm explain <package>`
 
-### Scan for security issues
+## Scan for security issues
 
 * **Run `npm audit`.**
 * **Run `npm explain <package>`** to see which direct dependency is the cause of a security vulnerability.
@@ -159,28 +159,28 @@ Also useful:
 
 * `npm audit --production`
 
-### Restart Visual Studio Code
+## Restart Visual Studio Code
 
 After updating some packages, especially ts-types (@types) packages, it might be necessary to restart VSCode. This is because some language features depend on the installed packages. These are only scanned during the start of VSCode.
 
-## How to decide to add a new library
+# How to decide to add a new library
 
 Each new library will add to the workload of maintaining your packages. It will also introduce a new possible source of bugs and security issues. So make a sound decision if you really need a new library. Overall you should **use as few libraries as possible**.
 
-### Reasons to use a library
+## Reasons to use a library
 
 * The library is essential for the app. E.g. framework libraries like _Angular_ or _Material-UI_.
 * The library adds a feature that is tideous to implement yourself. E.g. security specific features or complex algorithms.
 * The library is useful, well supported and established in the community. E.g. tools like _lodash_ or _rxjs_.
 
-### Reasons to not use a library
+## Reasons to not use a library
 
 * You can implement the feature yourself in a reasonable amount of time.
 * The library only adds syntactic sugar.
 * The library is in a pre-release state, deprecated or not well supported.
 * You only want to use a minor feature of an extensive library.
 
-### Things you should check before adding a new library
+## Things you should check before adding a new library
 
 If one check fails, you should perhaps look for another library.
 
@@ -196,7 +196,7 @@ If one check fails, you should perhaps look for another library.
 * Additionally you can e.g. check the "Insights" on _GitHub_ to check if the **ticket flow** is good.
 * It should be clear who the **maintainers** of the library are and if they can be trusted.
 
-## Semantic version hints
+# Semantic version hints
 
 Correct semantic version hints are essential for quickly updating your packages.
 
