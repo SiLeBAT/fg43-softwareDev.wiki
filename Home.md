@@ -8,6 +8,7 @@ Please navigate to one of the pages of interest:
   * [Git Workflow](Git-Workflow)
   * [Review workflow](Review-workflow-for-GerritHub-ZenHub)
   * [Release Workflow](Release-Workflow)
+  * [How to manage npm packages](How-to-manage-npm-packages)
   * [Test Portfolio](Test-Portfolio)
   * [Server side Logging](Server-side-Logging)
 * Project Workflows
