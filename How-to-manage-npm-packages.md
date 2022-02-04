@@ -11,7 +11,9 @@ Tested with npm v8
   * [Remove a package](#remove-a-package)
   * [Downgrade a package](#downgrade-a-package)
   * [Install a new package](#install-a-new-package)
+  * [Update sub-dependencies](#update-sub-dependencies)
 * [Solve proplems](#solve-problems)
+  * [Conflicting peer dependencies](#conflicting-peer-dependencies)
   * [Fix package-lock](#fix-package-lock)
   * [Recreate package-lock](#recreate-package-lock)
   * [List installed packages and problems](#list-installed-packages-and-show-problems)
@@ -26,7 +28,7 @@ Tested with npm v8
 
 # **DO NOT**
 
-* **Use `npm update`.** This will update _package-lock.json_ but not _package.json_.
+* **Carelessly use `npm update`.** This will update _package-lock.json_ but not _package.json_.
 * **Delete _package-lock.json_ and _node\_modules_ and run `npm install`.** This will update _package-lock.json_ but not _package.json_. See also [Recreate _package-lock.json_](#recreate-package-lock).
 * **Carelessly add new libraries.** Instead go through [How to decide to use a new library](#how-to-decide-to-use-a-new-library).
 * **Update libraries without checking their changelogs.**
@@ -73,7 +75,7 @@ Update _package-lock.json_ and _node\_modules_ to exactly the versions as define
 * **Set version in _package.json_**
 * **Ensure it is the latest satisfied version** by semantic versioning.
   * You can use _Version Lens_ to see that the package is tagged "satisfies latest".
-  * Or use `npm outdated <package>` to see if the "Current" version is the same as the "Wanted" version.
+  * Or use `npm outdated <package>` to see if the new version is the same as the "Wanted" version.
 * **Save _package.json_**
 * **Run `npm install`.** This also updates the dependency tree in _package-lock.json_.
 * **Run `npm list <package>`** to check if the right version was installed.
@@ -107,7 +109,33 @@ Update _package-lock.json_ and _node\_modules_ to exactly the versions as define
 * **Run `npm install <package>@<version> --save-prod|save-dev`**
 * **Set semantic version hint in _package.json_.** See: [Semantic version hints](#semantic-version-hints)
 
+## Update sub-dependencies
+
+This should not be necessary when you only use stable libraries and update them regularly.
+
+Update all sub-dependencies:
+
+* **[Recreate the _package-lock.json_](#recreate-package-lock)**
+
+Update all occurrences of a sub-dependency:
+
+* **Run `npm update <sub-package>`**
+
+Update all sub-dependencies of a package:
+
+* **[Remove the package](#remove-a-package)**
+* **[Reinstall the package](#install-a-new-package)**, with the same version.
+* **Restore the semantic version hint**
+
 # Solve problems
+
+## Conflicting peer dependencies
+
+It might be necessary to install packages with conflicting peer dependencies.
+
+**Use with care**: This will ignore all dependency errors during install.
+
+* **Use `npm install --force`**. 
 
 ## Fix package-lock
 
@@ -127,11 +155,15 @@ _package.json_ => *_node\_modules_ => *_package-lock.json_
 
 Recreate your dependency tree. This might be useful after a major update to optimize the tree.
 
-**Use with care**: Ensure all package definitions in _package.json_ are up-to-date to the latest version as defined by the semantic version hints. Because this will update your packages but will not change your _package.json_ accordingly.
+**Use with care**: Ensure all package definitions in _package.json_ are up-to-date to the latest version as defined by the semantic version hints. Because this will update all your packages but will not change your _package.json_ accordingly.
 
 * **Delete _package-lock.json_**
 * **Delete _node\_modules_**
 * **Run `npm install`**
+
+Also useful:
+
+* `npm dedupe` to optimize the package tree.
 
 ## List installed packages and show problems
 
@@ -148,7 +180,8 @@ Also useful:
 
 * `npm list --dev`
 * `npm list --prod`
-* `npm explain <package>`
+* `npm explain <package>` for detailed information why a package is used.
+* `npm outdated` to compare installed versions to newest versions available.
 
 ## Scan for security issues
 
