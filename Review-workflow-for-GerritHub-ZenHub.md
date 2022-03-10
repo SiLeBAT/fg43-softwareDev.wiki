@@ -1,3 +1,5 @@
+# Deprecated
+
 For more extensive tickets it is recommended to use the following commit-review workflow.
 
 # 1 Vorbereitungsphase
