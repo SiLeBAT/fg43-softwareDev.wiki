@@ -5,14 +5,11 @@ Please note that we follow the GitFlow branching model: http://nvie.com/posts/a-
 
 ## Cloning the repository
 
-1. Clone the repository from the Gerrit server: 
+1. Clone the repository from the GitHub server: 
 
-````
-git clone "https://review.gerrithub.io/SiLeBAT/mibi-portal-client" && (cd "mibi-portal-client" && mkdir -p .git/hooks && curl -Lo `git rev-parse --git-dir`/hooks/commit-msg https://review.gerrithub.io/tools/hooks/commit-msg; chmod +x `git rev-parse --git-dir`/hooks/commit-msg)
-````
 ## Day to day work
 
-This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story. As we use Gerrit as a CR tool, we follow the standard Gerrit workflow.  Please see an example here: https://review.gerrithub.io/Documentation/intro-gerrit-walkthrough.html
+This workflow is default workflow, applicable when one developer with Repository access works on a ticket detailing a user story.
 
 1. Make sure all your local branches are up-to-date (especially develop):
 
@@ -45,7 +42,7 @@ You also can use multiple references. If you are going to commit e.g. something 
 
 `Ticket: #5 SiLeBAT/mibi-portal-client#0`
 
-Please note: A ticket reference may not be preceeded by an non space character.
+Please note: A ticket reference may not be preceded by a non space character.
 
 5. Checkout develop, make sure it's up-to-date.
 ````
@@ -59,20 +56,13 @@ Please note: A ticket reference may not be preceeded by an non space character.
 (on story branch)$ git rebase develop
 ````
 
-7. Test the story on the developer machine & if working push your accepted changes to the develop branch, set a Reviewer via the GerritHub Web interface & wait for the review
+7. Test the story on the developer machine & if working push your accepted changes to GitHub.  In GitHub create a Pull Request via the UI. Set a Reviewer, link the parent issue & wait for the review
 
-`(on story branch)$ git push origin HEAD:refs/for/develop`
+`(on story branch)$ git push origin story/123
 
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
-8. If additional changes are required after the review, integrate these with 
-`git commit --amend`
-and push again
-`$ git push origin HEAD:refs/for/develop`
-
-9. When the CR returns a +2, submit the Pull request using the GerritHub interface (https://review.gerrithub.io).  GerritHub will forward the change to GitHub.
-
-10. Finally pull the changes into develop to make sure it's up to date & delete the story branch
+8. When the PR is accepted, merge the changes (by rebasing) into develop & delete the story branch
 
 `````
 (on story branch)$ git checkout develop
@@ -83,7 +73,7 @@ and push again
 ### Working with subtasks
 If the story has been subdivided into subtasks, an alternative workflow is necessary:
 
-3. Push the story branch onto Gerrit
+3. Push the story branch onto GitHub
 ````
 (on story branch)$ git push --set-upstream origin story/123
 ````
@@ -127,18 +117,14 @@ Please note: A ticket reference may not be preceded by a non space character.
 (on subtask branch)$ git rebase story/123
 ````
 
-9. Push your accepted changes to the story branch branch, set a Reviewer via the GerritHub Web interface & wait for the review
+9. Push your accepted changes to the story branch branch, set a Reviewer via the GitHub Web interface & wait for the review
 
-`(on subtask branch)$ git push origin HEAD:refs/for/story/123`
+`(on subtask branch)$ git push origin story/123`
 
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
-8. If additional changes are required after the review, integrate these with 
-`git commit --amend`
-and push again
-`$ git push origin HEAD:refs/for/story/123`
 
-10. When the CR returns a +2, submit the Pull request using the GerritHub interface (https://review.gerrithub.io).  GerritHub will forward the change to GitHub.
+10. When the CR returns a +2, submit the Pull request
 
 11. Finally pull the changes into story to make sure it's up to date & delete the subtask branch
 
@@ -178,18 +164,11 @@ Please note: A ticket reference may not be preceeded by an non space character.
 (on story branch)$ git rebase develop
 ````
 
-16. Test the story on the developer machine & if working push your accepted changes to the develop branch, set a Reviewer via the GerritHub Web interface & wait for the review
-
-`(on story branch)$ git push origin HEAD:refs/for/develop`
+16. Test the story on the developer machine & if working push your accepted changes to the develop branch,
 
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
-17. If additional changes are required after the review, integrate these with 
-`git commit --amend`
-and push again
-`$ git push origin HEAD:refs/for/develop`
-
-18. Since the individual subtasks have been code reviewed, no additional CR is necessary.  Give yourself a +2 and a pat on the back, and submit the Pull request using the GerritHub interface (https://review.gerrithub.io).  GerritHub will forward the change to GitHub.
+18. Since the individual subtasks have been code reviewed, no additional CR is necessary.  Merge the Pull request.
 
 19. Finally pull the changes into develop to make sure it's up to date & delete the story branch
 
