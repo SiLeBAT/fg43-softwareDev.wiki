@@ -11,6 +11,7 @@ Please navigate to one of the pages of interest:
   * [How to manage npm packages](How-to-manage-npm-packages)
   * [Test Portfolio](Test-Portfolio)
   * [Server side Logging](Server-side-Logging)
+  * [Local Development Practices](Local-Development-Practices)
 * Project Workflows
   * [Scrum](Scrum)
   * [Ticket Workflow](Ticket-Workflow)
