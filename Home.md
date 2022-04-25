@@ -15,4 +15,5 @@ Please navigate to one of the pages of interest:
 * Project Workflows
   * [Scrum](Scrum)
   * [Ticket Workflow](Ticket-Workflow)
+  * [Maintenance cycle](Npm-package-maintenance-cycle)
 * [Developer Training](Developer-Training)
