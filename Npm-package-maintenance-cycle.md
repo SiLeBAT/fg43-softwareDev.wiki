@@ -48,7 +48,7 @@ To implement the maintenance workflow to an existing project the following steps
 
 _Estimated workload: Half a day_
 
-This should be done once a sprint. You should spent at least half a day for this.
+This should be done at the last day of each sprint. You should spent at least half of that day.
 
 ## Minor updates
 
@@ -72,9 +72,9 @@ If the update breaks the app you will see it during your daily development work.
 
 ## Major update
 
-Update at least **one unstable package** at max **one major version** beginning with the most critical one.
+Update at least **one unstable package** at max **one major version** beginning with the most critical one. The changes should be referenced in a ticket with no estimation points. The ticket can be written beforehand or during the update.
 
-Note: The following steps are also applicable if you update a package outside this cycle, e.g. through a ticket.
+Note: The following steps are also applicable if you update a package outside this cycle, e.g. through a normal ticket.
 
 * **Run `npm ci`**
 * **Either:**
@@ -92,7 +92,7 @@ Note: The following steps are also applicable if you update a package outside th
 
 If there is enough time multiple packages can be updated. But keep to one commit per package and major version.
 
-If an update takes more time than planed, interrupt the process and create a separate ticket.
+If an update takes more time than planed: Interrupt the process and create a separate ticket to be groomed and integrated into the normal ticket flow.
 
 # Release cycle
 
