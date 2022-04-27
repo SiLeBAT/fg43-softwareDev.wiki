@@ -7,8 +7,8 @@ Tested with npm v8
 * [Prerequisites](#prerequisites)
 * [Preparation](#preparation)
 * [Maintenance cycle](#maintenance-cycle)
-  * [Minor updates](#minor-updates)
-  * [Major update](#major-update)
+  * [Minor updates](#update-packages)
+  * [Major update](#resolve-unstable-package)
 * [Release cycle](#release-cycle)
 
 # Prerequisites
