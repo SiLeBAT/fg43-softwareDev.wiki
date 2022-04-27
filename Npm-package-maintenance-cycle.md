@@ -36,7 +36,7 @@ To implement the maintenance workflow to an existing project the following steps
   * **Adapt the versions in your _package.json_** to the ones listed in the step above.
 * **Add each package to _package.html_** with all information required.
 * **Set semantic version hints in _package.json_** as defined in _package.html_. See also: *[How to manage npm packages](How-to-manage-npm-packages#semantic-version-hints)* wiki.
-* **Run `npm install` and check if _package-lock.json_ stays unchanged.**
+* **Run `npm install` and ensure that no packages have changed in _package-lock.json_.**
 * You might to want to recreate your package tree now:
   * **Delete _package-lock.json_**
   * **Delete _node_modules_ folder**
