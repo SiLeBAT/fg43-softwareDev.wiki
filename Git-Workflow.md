@@ -56,10 +56,11 @@ Please note: A ticket reference may not be preceded by a non space character.
 (on story branch)$ git rebase develop
 ````
 
-7. Test the story on the developer machine & if working push your accepted changes to GitHub.  In GitHub create a Pull Request via the UI. Set a Reviewer, link the parent issue & wait for the review
+7. Test the story on the developer machine & if working push your accepted changes to GitHub.
 
-`(on story branch)$ git push origin story/123
+`(on story branch)$ git push --set-upstream origin story/123
 
+In GitHub create a Pull Request via the UI. Set a Reviewer, connect the parent issue & wait for the review.
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
 8. When the PR is accepted, merge the changes (by rebasing) into develop & delete the story branch
