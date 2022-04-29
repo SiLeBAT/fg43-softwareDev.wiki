@@ -63,7 +63,7 @@ Please note: A ticket reference may not be preceded by a non space character.
 In GitHub create a Pull Request via the UI. Set a Reviewer, connect the parent issue & wait for the review.
 N.B. For a great introduction on how to conduct a code review, see https://mtlynch.io/human-code-reviews-1/
 
-8. When the PR is accepted, merge the changes (by rebasing) into develop & delete the story branch
+8. When the PR is accepted, squash and merge the changes into develop via the UI & delete the story branch
 
 `````
 (on story branch)$ git checkout develop
