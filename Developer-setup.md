@@ -1,4 +1,3 @@
-# System Prerequisites
 # git
 
 https://git-scm.com/download
@@ -6,6 +5,7 @@ https://git-scm.com/download
 And please follow the first time set-up: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
 # Node version Manager
+
 nvm
 
 # node (16.15.0)
