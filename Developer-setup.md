@@ -12,7 +12,7 @@ nvm
 
 https://nodejs.org/en/
 
-# npm (tested with 8.1.2)
+# npm (tested with 6.13.4)
 
 ## configuration for Linux/Mac (for using npm without sudo)
 
