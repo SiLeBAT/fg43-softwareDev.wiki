@@ -81,7 +81,7 @@ Exemplary workflow for resolving a package by updating:
 * **Adapt code** to fix any breaking changes.
 * **Test** by running all applicable tests and manually testing the app.
 * **Update _package.html_**. Your picked package might still be unstable. That is not a problem as long as it is documented.
-* **Commit.** The commit message should state: "Update foo to vX.Y.Z". Comment on any relevant code changes.
+* **Commit.** The commit message should state: "Update foo to X.Y.Z". Comment on any relevant code changes.
 
 If there is enough time multiple packages can be updated. But keep to one commit per package and major version.
 
