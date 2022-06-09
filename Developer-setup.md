@@ -6,7 +6,7 @@ And please follow the first time set-up: https://git-scm.com/book/en/v2/Getting-
 
 # Node version Manager
 
-nvm
+* Windows: https://github.com/coreybutler/nvm-windows/releases
 
 # node (16.15.0)
 
