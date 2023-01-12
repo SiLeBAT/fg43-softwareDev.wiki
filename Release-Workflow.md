@@ -59,16 +59,20 @@ The steps in this workflow have to be applied to each of the following repositor
 
 # Release candidate post-deployment for each `REPO`
 
-1. Merge release branch back into develop:
+1. Merge release branch back into develop, fix merge conflicts if necessary:
+
 ````
   >git checkout develop
   >git merge --no-ff release-${version_number}
   >git push
 ````
-2. Delete the release branch:
+
+2. Delete the release branch (optional):
+
 ````
   >git branch -d release-${version_number}
 ````
+
 3. In ZenHub -> Reports -> Release Reports: rename the `REPO`-rc-${version-number} releases to `REPO`-${version-number}. 
 
 4. Update the Release configuration table in the 'Release configuration' wiki.
@@ -85,7 +89,7 @@ The steps in this workflow have to be applied to each of the following repositor
     >git checkout -b hotfix-${version_number} master
 ````
 
-4. Implement hotfix features.
+4. Implement hotfix features in one or more separate commits.
 
 ````
     >git add .
@@ -109,3 +113,44 @@ The steps in this workflow have to be applied to each of the following repositor
 
 6. In ZenHub -> Reports -> Release Reports: rename the `REPO`-snapshot releases to `REPO`-rc-${version-number}.  Create new `REPO`-snapshot releases.
 7. Deploy hotfix branch on the nolar host using the parameterized `mibi-portal` jenkins job (change the default branches to the appropriate versions)
+
+# Hotfix candidate testing
+
+1. Do regression tests & fix bugs
+2. DO NOT add new features
+3. Update the FAQ, if necessary
+
+# Hotfix candidate deployment for each `REPO`
+
+1. When the state of the hotfix candidate is ready to become a real hotfix (bugs fixed & testing gave the OK), merge into master:
+
+````
+  >git checkout master
+  >git pull
+  >git merge --no-ff hotfix-${version_number}
+  >git push
+  >git tag -a v${version_number}
+  >git push origin v${version_number}
+````
+
+2. Build & deploy hotfix branch on PROD server using the parameterized `mibi-portal` jenkins job. (see [Deployment](https://github.com/SiLeBAT/mibi-portal-resources/wiki/Deployment-of-Mibi-Portal))
+
+# Hotfix candidate post-deployment for each `REPO`
+
+1. Merge hotfix branch back into develop, fix merge conflicts if necessary:
+
+````
+  >git checkout develop
+  >git merge --no-ff hotfix-${version_number}
+  >git push
+````
+
+2. Delete the hotfix branch (optional):
+
+````
+  >git branch -d hotfix-${version_number}
+````
+
+3. In ZenHub -> Reports -> Release Reports: rename the `REPO`-rc-${version-number} releases to `REPO`-${version-number}. 
+
+4. Update the Release configuration table in the 'Release configuration' wiki.
