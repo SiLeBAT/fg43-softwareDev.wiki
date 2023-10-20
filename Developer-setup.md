@@ -4,6 +4,8 @@ https://git-scm.com/download
 
 And please follow the first time set-up: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
+A graphical UI for Git is also recommended, e.g. SourceTree: https://www.sourcetreeapp.com/
+
 # Node version Manager
 
 * Windows: https://github.com/coreybutler/nvm-windows/releases
@@ -49,6 +51,7 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 * 'HTML Preview', 'Markdown Preview Enhanced'
 * 'ESLint', 'stylelint', 'markdownlint', 'Beautify css/sass/cscc/less'
 * 'Debugger for Chrome'
+* ZenHub extension for Chrome
 
 Happy coding!
 
