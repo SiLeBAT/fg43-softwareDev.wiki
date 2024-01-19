@@ -44,6 +44,24 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 
 * `npm install npm@6.13.4 -g`
 
+# Access Token set-up to use our own packages
+
+MiBI-Portal & FCL servers now have a dependency to a package found on the GitHub npm registry.
+
+In order to access it your GitHub personal access token will need to have read access to github packages.
+
+In addition your local npm program needs to have access to those credentials.
+
+this is done like this:
+
+npm login --scope=@SiLEBAT --registry=https://npm.pkg.github.com/
+
+username: your github username (e.g. mine is dptolle)
+
+password: the Token
+
+email: your github email
+
 # Recommended developer Visual Studio Code Plugins
 * 'Open In Default Browser'
 * 'Git History', 'GitLens'
@@ -54,5 +72,6 @@ excerpt from: https://www.competa.com/blog/how-to-run-npm-without-sudo/
 * ZenHub extension for Chrome
 
 Happy coding!
+
 
 
