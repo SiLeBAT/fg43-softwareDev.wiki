@@ -54,7 +54,7 @@ In addition your local npm program needs to have access to those credentials.
 
 this is done like this:
 
-npm login --scope=@SiLEBAT --registry=https://npm.pkg.github.com/
+npm login --scope=@SiLEBAT --registry=https://npm.pkg.github.com/ --auth-type=legacy
 
 username: your github username (e.g. mine is dptolle)
 
