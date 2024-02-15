@@ -77,6 +77,8 @@ The steps in this workflow have to be applied to each of the following repositor
 
 4. Update the Release configuration table in the 'Release configuration' wiki.
 
+5. In the Parse Dashboard of the new production download all class schemas and save them in the master-data repo under src/parse/schema/release-${version_number}
+
 # Hotfix
 
 # Hotfix branch preparation for each `REPO`
@@ -154,3 +156,5 @@ The steps in this workflow have to be applied to each of the following repositor
 3. In ZenHub -> Reports -> Release Reports: rename the `REPO`-rc-${version-number} releases to `REPO`-${version-number}. 
 
 4. Update the Release configuration table in the 'Release configuration' wiki.
+
+5. In the Parse Dashboard of the new production download all class schemas and save them in the master-data repo under src/parse/schema/release-${version_number}
