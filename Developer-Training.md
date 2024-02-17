@@ -16,6 +16,7 @@
 ### Schedule
 |Date|Topic|Speaker|
 |----|-----|-------|
+|12.02.2024|Introduction to Microservices|MI|
 |30.10.2020|Introduction to Design Thinking|SP|
 |21.08.2020|Cube CSS|MK|
 |17.07.2020|Firebase|JF|
