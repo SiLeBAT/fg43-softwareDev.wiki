@@ -46,9 +46,9 @@ The steps in this workflow have to be applied to each of the following repositor
 
 # Release candidate deployment for each `REPO`
 
-1. When the state of the release candidate is ready to become a real release (bugs fixed & testing gave the OK), merge into master (ADV Portal) or masteravv (AVV Portal):
+1. When the state of the release candidate is ready to become a real release (bugs fixed & testing gave the OK), merge into master (AVV Portal) or masteradv (ADV Portal):
 ````
-  >git checkout master OR masteravv
+  >git checkout master OR masteradv
   >git pull
   >git merge --no-ff release-${version_number}
   >git push
@@ -85,10 +85,10 @@ The steps in this workflow have to be applied to each of the following repositor
 
 1. Decide the hotfix features to implement, usually a critical bug fix or library updates.
 2. Based on the current version number, determine the new version number (see Semantic Versioning: https://semver.org/).
-3. Create a hotfix branch from `master` (ADV Portal) or `masteravv` (AVV Portal) where `${version_number}` is the actual new version number e.g. 1.2.0):
+3. Create a hotfix branch from `master` (AVV Portal) or `masteradv` (ADV Portal) where `${version_number}` is the actual new version number e.g. 1.2.0):
 
 ````
-    >git checkout -b hotfix-${version_number} master OR masteravv
+    >git checkout -b hotfix-${version_number} master OR masteradv
 ````
 
 4. Implement hotfix features in one or more separate commits.
@@ -124,10 +124,10 @@ The steps in this workflow have to be applied to each of the following repositor
 
 # Hotfix candidate deployment for each `REPO`
 
-1. When the state of the hotfix candidate is ready to become a real hotfix (bugs fixed & testing gave the OK), merge into master (ADV Portal) or masteravv (AVV Portal):
+1. When the state of the hotfix candidate is ready to become a real hotfix (bugs fixed & testing gave the OK), merge into master (AVV Portal) or masteradv (ADV Portal):
 
 ````
-  >git checkout master OR masteravv
+  >git checkout master OR masteradv
   >git pull
   >git merge --no-ff hotfix-${version_number}
   >git push
